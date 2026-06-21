@@ -1,16 +1,16 @@
-# fly.toml - Fly.io Configuration for M3U8 Proxy Server
-# Replace 'your-app-name' with your chosen app name before deploying
+# fly.toml app configuration file generated for another-proxy on 2026-06-21T17:54:46Z
 #
-# See https://fly.io/docs/reference/configuration/
+# See https://fly.io/docs/reference/configuration/ for information about how to use this file.
+#
 
-app = 'm3u8-proxy'
-primary_region = 'iad'  # Choose your preferred region (e.g., iad, lax, fra, sin)
+app = 'another-proxy'
+primary_region = 'ams'
 
 [build]
 
 [env]
-  PORT = '8080'
   HOST = '0.0.0.0'
+  PORT = '8080'
 
 [http_service]
   internal_port = 8080
