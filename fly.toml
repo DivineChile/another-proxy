@@ -3,7 +3,7 @@
 #
 # See https://fly.io/docs/reference/configuration/
 
-app = 'your-app-name'
+app = 'm3u8-proxy'
 primary_region = 'iad'  # Choose your preferred region (e.g., iad, lax, fra, sin)
 
 [build]
